@@ -1,0 +1,58 @@
+name: Gate or trail info problem
+description: A gate status, obstacle or trail report shown in RECON looks wrong, out of date, duplicated or inappropriate.
+title: "[Trail info]: "
+labels: ["trail-data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        RECON is built on reports from people in the field. If you can, the quickest fix is to **update the gate or trail status in the app** next time you're there. Use this form when you can't fix it in the app, or when a report looks inappropriate or misleading.
+
+        Please keep it public-safe:
+        - **Don't post gate codes, lock combinations, key details** or anything that would help someone get past a closure they aren't allowed through.
+        - Give a general area, not your home or a private address.
+        - **For emergencies call 911.** To report a wildfire, call the BC Wildfire Service at 1-800-663-5555 ([more ways to report](https://www2.gov.bc.ca/gov/content/safety/wildfire-status/contact-channels/report-a-wildfire)). This repository isn't monitored around the clock.
+  - type: dropdown
+    id: problem-type
+    attributes:
+      label: What's wrong?
+      options:
+        - Gate status is wrong or out of date
+        - Obstacle or trail condition is wrong or out of date
+        - Item is in the wrong place on the map
+        - Duplicate report
+        - Report is inappropriate, offensive or misleading
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: General area
+      description: Region, nearest community, or road or trail name.
+      placeholder: Harrison East FSR near km 15
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What does RECON show, and what's actually there?
+      placeholder: RECON shows the gate as open, but it was locked when I drove through on Nov 20.
+    validations:
+      required: true
+  - type: input
+    id: observed
+    attributes:
+      label: When did you see it?
+      placeholder: 2026-11-20
+  - type: checkboxes
+    id: tried-app
+    attributes:
+      label: Updating in the app
+      options:
+        - label: I tried to update this in the app but couldn't.
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: A screenshot of the item in RECON helps us find it. Crop or blur anything you don't want to make public.
