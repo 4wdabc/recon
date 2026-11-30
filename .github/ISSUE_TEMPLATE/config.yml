@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions, ideas and general discussion
+    url: https://github.com/4wdabc/recon/discussions
+    about: Ask how something works, share tips, or talk through an idea with other RECON users.
+  - name: Membership, accounts and gate access
+    url: https://4wdabc.ca/contact-us/
+    about: For help with your 4WDABC membership, account or gate access, contact 4WDABC directly.
+  - name: RECON community on Facebook
+    url: https://www.facebook.com/groups/4wdabcrecon
+    about: Updates and conversation with the RECON community on Facebook.
+  - name: Security or privacy issue
+    url: https://github.com/4wdabc/recon/security/policy
+    about: Please report security and privacy problems privately, not in a public issue.

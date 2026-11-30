@@ -1,0 +1,111 @@
+name: Bug report
+description: Something in the RECON app is broken or not working the way it should.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make RECON better. Everything you write here is **public**, so please leave out personal details such as your email, phone number, membership number or home address, and check screenshots for anything you don't want to share.
+
+        If this is a security or privacy problem, please don't post it here. Follow our [security policy](https://github.com/4wdabc/recon/security/policy) instead.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you start
+      options:
+        - label: I searched the existing issues and this hasn't been reported yet.
+          required: true
+        - label: I'm using the latest version of RECON from the Play Store or App Store.
+          required: false
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem. What did you see?
+      placeholder: When I tap a gate on the map, the app closes.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+      placeholder: The gate details should open.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that lead to the problem, as precisely as you can.
+      placeholder: |
+        1. Open RECON
+        2. Go to ...
+        3. Tap ...
+        4. See the problem
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - It happened once
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android
+        - iPhone
+        - iPad
+        - Mac or other
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      description: "Android: Settings > Apps > 4WDABC Recon. iPhone or iPad: Settings > General > iPhone Storage > 4WDABC RECON."
+      placeholder: "1.50"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and OS version
+      placeholder: Pixel 8, Android 15 / iPhone 14, iOS 18.1
+    validations:
+      required: true
+  - type: dropdown
+    id: connectivity
+    attributes:
+      label: Were you online when it happened?
+      description: Many trails have little or no cell coverage, so this helps us narrow things down.
+      options:
+        - Online (cell or Wi-Fi)
+        - Weak or patchy signal
+        - Offline / no signal
+        - Not sure
+  - type: dropdown
+    id: member
+    attributes:
+      label: Were you signed in as a 4WDABC member?
+      options:
+        - "Yes"
+        - "No"
+        - Not sure
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or screen recordings
+      description: Drag files here if they help explain the problem. Crop or blur any locations, names or account details you don't want to make public.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: General area (for example, a region or forest service road) if the problem is location related, recent changes to your phone, or anything else that might help.
